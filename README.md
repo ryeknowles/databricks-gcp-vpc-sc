@@ -1,5 +1,7 @@
 # VPC Service Controls for Databricks on Google Cloud
 
+> **Moved.** This project now lives in the [`gcp-vpc-sc`](https://github.com/ryeknowles/databricks/tree/main/gcp-vpc-sc) folder of [ryeknowles/databricks](https://github.com/ryeknowles/databricks), with its full history. This repository is archived and no longer updated.
+
 A Terraform template and guide for putting Databricks and its data behind a [VPC Service Controls](https://cloud.google.com/vpc-service-controls/docs/overview) perimeter, for classic and serverless compute.
 
 With a perimeter in place, a stolen key or an over-broad IAM grant isn't enough to read your buckets from a network you haven't allowed. The request must also come from somewhere you allow. Databricks runs partly outside your projects, so the perimeter needs rules for it. This repository builds those rules, tests them without blocking anything, and then enforces them.
